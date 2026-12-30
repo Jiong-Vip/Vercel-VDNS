@@ -13,7 +13,7 @@
 
 process.env.Key = 'test-key';
 process.env.Secret = 'test-secret';
-process.env.YM = 'y1s1.cc.cd';
+process.env.YM = 'example.com';
 
 const mock = require('./mock-api');
 
@@ -81,7 +81,7 @@ async function main() {
   check('失败条数', 0, run2.counts.failed);
 
   console.log('\n=== 3. 真正失败（400）应记失败且不重试');
-  mock.state.records = mock.state.records.filter(function (r) { return r.name !== 'ipv6-2.y1s1.cc.cd'; });
+  mock.state.records = mock.state.records.filter(function (r) { return r.name !== 'ipv6-2.example.com'; });
   process.env.FAULT_REJECT = 'ipv6-2';
   const run3 = await sync.runSync(config, { trigger: 'api' });
   check('其余记录跳过数', 11, run3.counts.skipped);
@@ -93,7 +93,7 @@ async function main() {
   delete process.env.FAULT_REJECT;
 
   console.log('\n=== 4. 地址变化应触发更新，缺失的补建');
-  const changed = mock.state.records.find(function (r) { return r.name === 'ipv4-1.y1s1.cc.cd'; });
+  const changed = mock.state.records.find(function (r) { return r.name === 'ipv4-1.example.com'; });
   changed.content = '1.1.1.1';
   const run4 = await sync.runSync(config, { trigger: 'api' });
   check('更新条数', 1, run4.counts.updated);
