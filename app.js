@@ -205,7 +205,7 @@
           '<tr><td>PW</td><td>面板访问密码</td></tr>' +
           '<tr><td>Key</td><td>DNSHE API Key</td></tr>' +
           '<tr><td>Secret</td><td>DNSHE API Secret</td></tr>' +
-          '<tr><td>YM</td><td>操作主域名，如 <code>y1s1.cc.cd</code></td></tr>' +
+          '<tr><td>YM</td><td>操作主域名，如 <code>example.com</code></td></tr>' +
           '<tr><td>CRON_SECRET</td><td>外部执行接口的密钥（可选但推荐）</td></tr>' +
         '</table>' +
         '<div class="hint">修改环境变量后需要重新部署才会生效。</div>' +
