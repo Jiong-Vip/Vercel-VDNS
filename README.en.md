@@ -182,6 +182,11 @@ cooldown (about 25 minutes in practice). The code handles it as follows:
 If you hit 429, wait out the cooldown and click "Run now" again; the next
 scheduled round also catches up automatically.
 
+## Contact
+
+Questions and feedback via the Telegram two-way bot: [@Drzo_Talk_Bot](https://t.me/Drzo_Talk_Bot)
+(Messages are forwarded to me personally; never send passwords, tokens, or other secrets. Replies are best-effort.)
+
 ## Disclaimer
 
 This project is not affiliated with Cloudflare, Vercel, DNSHE, or BestCF.
