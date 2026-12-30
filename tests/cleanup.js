@@ -2,7 +2,7 @@
 
 /**
  * 删除测试过程中创建的 ipv4-1~6 / ipv6-1~6 记录，恢复域名原有状态。
- *   Key=xxx Secret=xxx YM=y1s1.cc.cd node tests/cleanup.js
+ *   Key=xxx Secret=xxx YM=example.com node tests/cleanup.js
  */
 
 const dnshe = require('../lib/dnshe');
