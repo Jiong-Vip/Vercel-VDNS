@@ -5,7 +5,7 @@
  * 会真的往 DNSHE 写记录，跑完请执行：
  *   CFDNS_KEY=... CFDNS_SECRET=... python ../tests/e2e/cleanup.py
  *
- *   PW=xxx Key=xxx Secret=xxx YM=y1s1.cc.cd CRON_SECRET=xxx node tests/e2e.js
+ *   PW=xxx Key=xxx Secret=xxx YM=example.com CRON_SECRET=xxx node tests/e2e.js
  */
 
 const { server } = require('./serve');
