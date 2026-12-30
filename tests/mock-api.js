@@ -20,7 +20,7 @@ const API_KEY = process.env.Key || 'test-key';
 const API_SECRET = process.env.Secret || 'test-secret';
 
 const state = {
-  domain: process.env.YM || 'y1s1.cc.cd',
+  domain: process.env.YM || 'example.com',
   subdomainId: 1412389330,
   records: [],
   nextId: 900000000001,
