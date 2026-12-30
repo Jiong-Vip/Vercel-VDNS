@@ -1,4 +1,6 @@
-# CFDNS 云端控制台（Vercel 版）
+<p align="center"><strong>简体中文</strong> | <a href="README.en.md">English</a></p>
+
+# VDNS — CFDNS 云端控制台（Vercel 版）
 
 把原来跑在 OpenWrt 上的"优选 IP → DNSHE 解析记录"搬到了 Vercel：
 打开网页输入密码就能操作，也可以由 GitHub Actions 定时调用 API 触发。
@@ -160,3 +162,11 @@ DNSHE 对写接口有突发限流，触发后返回 `429` 并给出冷却时间�
 - 12 条写入以 3 并发 + 200ms 错峰执行，正常一轮不会触发限流
 
 如果日志里出现 429，等冷却后再点一次「立即执行」即可，下一轮定时任务也会自动补齐。
+
+## 免责声明
+
+本项目与 Cloudflare、Vercel、DNSHE、BestCF 无任何关联。本工具会自动写入 DNS 解析记录，配置错误可能导致域名解析中断；首次运行前请核对变量，使用风险自负，作者不对解析或服务中断负责。
+
+## 许可
+
+[MITNC-1.1](LICENSE)（MIT + No Capture License，source-available，非 OSI 开源许可）。
