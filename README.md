@@ -137,9 +137,9 @@ node tests/mock-e2e.js
 **真实接口端到端测试**（会真的写 DNSHE，跑完记得清理）：
 
 ```bash
-PW=xxx Key=xxx Secret=xxx YM=y1s1.cc.cd CRON_SECRET=xxx node tests/e2e.js
-Key=xxx Secret=xxx YM=y1s1.cc.cd node tests/cleanup.js   # 清理测试记录
-Key=xxx Secret=xxx YM=y1s1.cc.cd node tests/diag.js      # 只读查看现有记录
+PW=xxx Key=xxx Secret=xxx YM=example.com CRON_SECRET=xxx node tests/e2e.js
+Key=xxx Secret=xxx YM=example.com node tests/cleanup.js   # 清理测试记录
+Key=xxx Secret=xxx YM=example.com node tests/diag.js      # 只读查看现有记录
 ```
 
 > 调试脚本都支持 `DNSHE_BASE` 环境变量指向 mock 或代理，不设则走真实接口。
